@@ -2,3 +2,4 @@ baseline/acquisition/** -text
 ann/acquisition/** -text
 ann/model/ann_model_data.h -text
 *.mat binary
+ann/training/*.csv -text

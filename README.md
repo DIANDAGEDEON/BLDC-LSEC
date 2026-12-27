@@ -1,6 +1,6 @@
 # BLDC-LSEC companion code
 
-Acquisition, verification, and analysis code for the **Trapezoidal BLDC Motors Low-Speed Sensorless Estimation and Control Dataset (BLDC-LSEC)**. The unified Zenodo dataset contains 358 experimental runs. The dataset's Zenodo record links to the version of this code used for the release.
+Acquisition, verification, and analysis code for the **Trapezoidal BLDC Motors Low-Speed Sensorless Estimation and Control Dataset (BLDC-LSEC)**. [Download and cite BLDC-LSEC Version 1.0.0 on Zenodo](https://doi.org/10.5281/zenodo.25672148). The dataset contains 358 experimental runs.
 
 The software uses Python 3.11 or later. Matplotlib 3.10.9 is used for figure generation. Serial acquisition uses pySerial, and building the optional digital scanner requires a C++17 compiler.
 
@@ -35,6 +35,12 @@ The baseline script regenerates the original 244-run and PI condition tables and
 | `ann/` | ANN bench acquisition, MATLAB training and export, powered comparison scripts, and fixed-point model artifacts |
 | `ann/model/` | Frozen model, exported C headers, and replay fixtures |
 
-The acquisition files retain the archived bytes so their SHA-256 hashes can be matched to the captured run manifests. For the original support files, see the [Version 2.0.0 software archive](https://doi.org/10.5281/zenodo.24847980). The [Version 3.0.0 ANN software archive](https://doi.org/10.5281/zenodo.25639186) includes the full frozen `training/` table and split used for MATLAB retraining. Use that folder as the first argument to `train_embedded_trim` with a separate output directory in MATLAB R2025b with Deep Learning Toolbox.
+Use the recorder SHA-256 digests in the run manifests to identify the acquisition code for each recording. The files in `ann/training/` preserve the training table and the training, validation, and test assignments used to fit the fixed-point model. For retraining, open MATLAB R2025b with Deep Learning Toolbox from the repository root and run:
 
-The software is distributed under the [MIT license](LICENSE). The measurements are distributed separately under CC BY 4.0.
+```matlab
+addpath('ann');
+mkdir('results/retrained');
+train_embedded_trim('ann/training', 'results/retrained');
+```
+
+The software is distributed under the [MIT license](LICENSE). The measurements are distributed under CC BY 4.0. Cite the Zenodo dataset when reusing the derived training tables.
