@@ -1,0 +1,9 @@
+{
+  "runs": 13,
+  "samples": 6980,
+  "firmware_mae_rpm": 3.565014779031426,
+  "floating_trim_mae_rpm": 3.2900810090994805,
+  "fixed_point_trim_mae_rpm": 3.2893092801030446,
+  "mean_quantization_delta_rpm": 0.2576847390996926,
+  "replay_scope": "Previously used campaign development split; open-loop per-frame replay without runtime slew."
+}

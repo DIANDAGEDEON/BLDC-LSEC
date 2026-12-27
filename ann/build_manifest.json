@@ -1,0 +1,117 @@
+[
+  {
+    "variant": "Baseline",
+    "rpm": 400,
+    "file": "Baseline_400RPM.out",
+    "sha256": "503dbd2001a21004f513e1f2f7434f6dae618b2170b18c88f33881c9e0accdab",
+    "msp_build": "msp430f5529-bemf-zcd-speed-pi-503dbd2001a2",
+    "hardware_validated": false
+  },
+  {
+    "variant": "Baseline",
+    "rpm": 450,
+    "file": "Baseline_450RPM.out",
+    "sha256": "02483c3b495896b5aaa0fc92e132a1e586297793709610f502f8a36b28f45eb9",
+    "msp_build": "msp430f5529-bemf-zcd-speed-pi-02483c3b4958",
+    "hardware_validated": false
+  },
+  {
+    "variant": "Baseline",
+    "rpm": 500,
+    "file": "Baseline_500RPM.out",
+    "sha256": "404d6284e1fcebbca136c4e0411cf82afc549d2f621ad260b78f809b3475babb",
+    "msp_build": "msp430f5529-bemf-zcd-speed-pi-404d6284e1fc",
+    "hardware_validated": false
+  },
+  {
+    "variant": "Baseline",
+    "rpm": 550,
+    "file": "Baseline_550RPM.out",
+    "sha256": "1a573cad0b0db265240bced59ea849a44b0b03453d213c4d56cc73bc9f52afbf",
+    "msp_build": "msp430f5529-bemf-zcd-speed-pi-1a573cad0b0d",
+    "hardware_validated": false
+  },
+  {
+    "variant": "Candidate",
+    "rpm": 400,
+    "file": "Candidate_400RPM.out",
+    "sha256": "41eadd09674549a6ad301e69f3b4620cfe1eea0dfd353d0a364a36b69d6c5745",
+    "msp_build": "msp430f5529-bemf-zcd-speed-pi-41eadd096745",
+    "hardware_validated": false
+  },
+  {
+    "variant": "Candidate",
+    "rpm": 450,
+    "file": "Candidate_450RPM.out",
+    "sha256": "852e97b961f5666f654210d42fcc61b5e9aa0fa48096d8885f77d160dd0a5dfe",
+    "msp_build": "msp430f5529-bemf-zcd-speed-pi-852e97b961f5",
+    "hardware_validated": false
+  },
+  {
+    "variant": "Candidate",
+    "rpm": 550,
+    "file": "Candidate_550RPM.out",
+    "sha256": "c4b4609ce9b885327fa7d50e764b09ce3fcbfc01ad571ee680a15fb08531c0c8",
+    "msp_build": "msp430f5529-bemf-zcd-speed-pi-c4b4609ce9b8",
+    "hardware_validated": false
+  },
+  {
+    "variant": "Candidate",
+    "rpm": 500,
+    "file": "Candidate_500RPM.out",
+    "sha256": "e9e2b370c4aa55244a78e281b4231f16e62b343ebd2bf1da09a05eb73d02afc5",
+    "msp_build": "msp430f5529-bemf-zcd-speed-pi-e9e2b370c4aa",
+    "hardware_validated": false
+  },
+  {
+    "variant": "Handoff",
+    "rpm": 500,
+    "file": "Handoff_500RPM.out",
+    "sha256": "949c4940d14ce6eea1746219e161d536f7ace7b34129beb792099e8fd4c68269",
+    "msp_build": "msp430f5529-bemf-zcd-speed-pi-949c4940d14c",
+    "hardware_validated": false,
+    "direction": "CCW",
+    "startup_guard": "F280 signed count travel and BEMF period agreement",
+    "handoff_duty_permille": 160
+  },
+  {
+    "variant": "ANNShadow",
+    "rpm": 500,
+    "file": "ANNShadow_500RPM.out",
+    "sha256": "580df2e34143f32faa34a05a2dd5ee83c00d76ba4d7400386f876517d1639dbe",
+    "msp_build": "msp430f5529-bemf-zcd-speed-pi-580df2e34143",
+    "mode": 1,
+    "hardware_validated": false,
+    "model_sha256": "5bfcd8fb349ad81bf44a5ea2597faec6dfac5a37538c022e29d01f48c3eec5bc"
+  },
+  {
+    "variant": "ANNActive",
+    "rpm": 500,
+    "file": "ANNActive_500RPM.out",
+    "sha256": "ed6071e0682ff7e7fa45531dc564fcfcaef506978e81077e017c6da0aa7433a8",
+    "msp_build": "msp430f5529-bemf-zcd-speed-pi-ed6071e0682f",
+    "mode": 2,
+    "hardware_validated": false,
+    "model_sha256": "5bfcd8fb349ad81bf44a5ea2597faec6dfac5a37538c022e29d01f48c3eec5bc"
+  },
+  {
+    "variant": "ANNShadow",
+    "rpm": 400,
+    "file": "ANNShadow_400RPM.out",
+    "sha256": "f31136150d7acdefe5a58ca3f78f1739147762d5132a988fd55ac65f4122c989",
+    "msp_build": "msp430f5529-bemf-zcd-speed-pi-f31136150d7a",
+    "mode": 1,
+    "hardware_validated": false,
+    "model_sha256": "5bfcd8fb349ad81bf44a5ea2597faec6dfac5a37538c022e29d01f48c3eec5bc"
+  },
+  {
+    "variant": "ANNActive",
+    "rpm": 400,
+    "file": "ANNActive_400RPM.out",
+    "sha256": "163f6282c96954576ab990cab680170d8822b404fb2ece68f46cd71a204b206d",
+    "msp_build": "msp430f5529-bemf-zcd-speed-pi-163f6282c969",
+    "mode": 2,
+    "hardware_validated": false,
+    "model_sha256": "5bfcd8fb349ad81bf44a5ea2597faec6dfac5a37538c022e29d01f48c3eec5bc"
+  }
+]

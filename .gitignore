@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+/BLDC_LSEC/
+/BLDC_LSEC.zip
+/BLDC_LSEC_Dataset*/
+/results/
+*.out
+*.exe
