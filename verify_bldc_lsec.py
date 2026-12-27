@@ -189,9 +189,6 @@ def verify(dataset, workers):
         require(set(selected) == set(index), "Selection and run index disagree")
         audit = unique(table(open_file, "digital_quality.csv"), "run_id")
         require(set(audit) == set(index), "Digital audit and run index disagree")
-        overlap = unique(table(open_file, "provenance/overlapping_runs.csv"), "run_id")
-        require(set(overlap) == {key for key, row in index.items() if "mendeley_v1" in row["source_snapshots"]},
-                "Version 1 provenance mismatch")
         ann = unique(table(open_file, "derived/ann_run_metrics.csv"), "run_id")
         require(set(ann) == {key for key, row in index.items() if row["campaign"] == "ann_paired_bench"},
                 "ANN metrics and run index disagree")
@@ -256,8 +253,6 @@ def verify(dataset, workers):
         "catalogued_support_files": len(catalogs),
         "attempts_in_selection": len(selection),
         "excluded_attempts": len(selection) - len(selected),
-        "baseline_overlapping_runs": len(overlap),
-        "baseline_equivalent_original_files": sum(int(row["original_files_matched"]) for row in overlap.values()),
         "repeat_payloads_with_distinct_run_ids": 0,
         "controller_packets": totals[0],
         "encoder_packets": totals[1],

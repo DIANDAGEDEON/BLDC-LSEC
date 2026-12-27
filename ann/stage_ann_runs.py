@@ -1,4 +1,4 @@
-"""Stage the lossless BLDC-LSEC Version 3 extension and its file ledger."""
+"""Stage PI startup and powered ANN runs with digital exports and per-file digests."""
 
 import argparse
 from concurrent.futures import ThreadPoolExecutor
@@ -90,12 +90,12 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("pi_root", type=Path)
     parser.add_argument("ann_root", type=Path)
-    parser.add_argument("v2_index", type=Path)
+    parser.add_argument("existing_index", type=Path)
     parser.add_argument("output", type=Path)
     parser.add_argument("digital_scanner", type=Path)
     parser.add_argument("--workers", type=int, default=4)
     args = parser.parse_args()
-    with args.v2_index.open(newline="", encoding="utf-8-sig") as stream:
+    with args.existing_index.open(newline="", encoding="utf-8-sig") as stream:
         seen = {row["run_id"] for row in csv.DictReader(stream)}
     tasks = []
     for campaign, root in (("pi_normal_startup", args.pi_root), ("ann_paired_bench", args.ann_root)):

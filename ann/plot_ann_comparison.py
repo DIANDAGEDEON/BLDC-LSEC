@@ -1,4 +1,4 @@
-"""Plot the six eligible 500-rpm load-step pairs from the Version 3 extension."""
+"""Plot the six eligible 500-rpm load-step pairs from the BLDC-LSEC powered benchmark."""
 
 import argparse
 from datetime import datetime
@@ -65,7 +65,7 @@ def plot(dataset, output):
     fig.legend(handles=handles, loc="upper center", bbox_to_anchor=(0.53, 0.995),
                ncol=4, frameon=False, columnspacing=1.4, handlelength=1.7, handletextpad=0.55)
     fig.supxlabel("Elapsed host time (s)", x=0.54, y=0.017, fontsize=9)
-    fig.savefig(output, metadata={"Title": "BLDC-LSEC Version 3 — powered load-step comparison"})
+    fig.savefig(output, metadata={"Title": "BLDC-LSEC — powered load-step comparison"})
     plt.close(fig)
 
 

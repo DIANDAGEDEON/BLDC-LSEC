@@ -9,7 +9,7 @@ from pathlib import Path
 from statistics import mean, median
 
 from score_ann_bench import encode, read, score, time_s
-from stage_v3 import table
+from stage_ann_runs import table
 
 
 def sustained(rows, predicate, duration_s):

@@ -19,12 +19,12 @@ def main():
     index = {
         row["run_id"]: row
         for row in rows(dataset / "run_index.csv")
-        if row["canonical_source"] == "mendeley_v2"
+        if row["campaign"] in {"No_Load", "At_Load", "PI_Controller"}
     }
     supplied = rows(dataset / "derived" / "run_metrics.csv")
     ordered_ids = [row["run_id"] for row in supplied]
     if len(index) != len(ordered_ids) or set(index) != set(ordered_ids):
-        raise ValueError("The original run metrics and the unified index identify different runs")
+        raise ValueError("The fixed-duty and coupled PI metrics do not match the run index")
     ordered = [index[run_id] for run_id in ordered_ids]
     folders = {row["run_id"]: (dataset / row["relative_directory"]).resolve() for row in ordered}
     if any(not folder.is_relative_to(dataset) for folder in folders.values()):
